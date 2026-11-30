@@ -1,20 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset 
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://7trb.com/</loc>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://7trb.com/learn.html</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://7trb.com/dashboard.html</loc>
-    <priority>0.7</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://7trb.com/</loc></url>
+  <url><loc>https://7trb.com/learn.html</loc></url>
+  <url><loc>https://7trb.com/ecosystem.html</loc></url>
+  <url><loc>https://7trb.com/transparency.html</loc></url>
+  <url><loc>https://7trb.com/handbook.html</loc></url>
+  <url><loc>https://7trb.com/academy/</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-1.html</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-2.html</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-3.html</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-4.html</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-5.html</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-6.html</loc></url>
+  <url><loc>https://7trb.com/academy/lesson-7.html</loc></url>
+  <url><loc>https://7trb.com/privacy.html</loc></url>
+  <url><loc>https://7trb.com/contact.html</loc></url>
 </urlset>
