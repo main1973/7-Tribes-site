@@ -15,7 +15,7 @@
       ['Nuru','https://nuruai.org/'], ['Telegram','https://t.me/SevenTribeowner']
     ]},
     {title:'Resources', links:[
-      ['Builders','/builders.html'], ['Developers','/developers.html'],
+      ['Detroit Resources','/detroit-resources.html'], ['Builders','/builders.html'], ['Developers','/developers.html'],
       ['Dashboard','/dashboard.html']
     ]}
   ];
