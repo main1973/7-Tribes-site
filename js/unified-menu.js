@@ -34,11 +34,11 @@
   }
 
   // Official public app favicons: Loop and Connect from their respective site
-  // assets, Nuru from its developer's website. Text remains visible if an icon fails.
+  // assets; ALKÉ Network from its official Google Play listing. Text remains visible if an icon fails.
   var APP_ICON_URLS = {
     'Loop': 'https://loop.7trb.com/favicon.png',
     'Connect': 'https://connect.7trb.com/favicon.ico',
-    'ALKÉ Network': 'https://nuruai.org/favicon.ico'
+    'ALKÉ Network': '/images/alke/app-icon.png'
   };
   function link(label, href, className) {
     var a = document.createElement('a');

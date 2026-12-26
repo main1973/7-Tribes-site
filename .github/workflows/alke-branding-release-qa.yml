@@ -1,7 +1,7 @@
 name: ALKÉ Network branding release QA
 on:
   push:
-    branches: [qa/alke-network-branding-20261226]
+    branches: [qa/alke-network-branding-20261226, qa/alke-official-artwork-20261226]
 permissions:
   contents: read
 jobs:
@@ -23,3 +23,14 @@ jobs:
       - run: node --check js/nuru.js
       - run: node --check js/unified-menu.js
       - run: node --test tests/nuru-state.test.cjs
+      - name: Validate locally served official ALKÉ images
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          for (const path of ["images/alke/app-icon.png","images/alke/app-browser.png"]) {
+            const bytes = fs.readFileSync(path);
+            assert.equal(bytes.subarray(0,8).toString('hex'), '89504e470d0a1a0a');
+            assert.ok(bytes.length > 1000);
+          }
+          JS
