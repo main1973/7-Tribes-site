@@ -49,5 +49,5 @@ footer{background:linear-gradient(#302111,#140e08);padding:41px 0 30px}.foot-gri
 <script>
 const menuButton=document.getElementById('menuButton');const links=document.getElementById('siteLinks');menuButton?.addEventListener('click',()=>{const open=links.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menuButton?.setAttribute('aria-expanded','false');}));
 const copyButton=document.getElementById('copyButton'),address=document.getElementById('contractAddress'),feedback=document.getElementById('copyFeedback');copyButton?.addEventListener('click',async()=>{const value=address.textContent.trim();try{await navigator.clipboard.writeText(value);feedback.textContent='Address copied.';}catch(e){const selection=window.getSelection();const range=document.createRange();range.selectNodeContents(address);selection.removeAllRanges();selection.addRange(range);feedback.textContent='Select and copy the highlighted address.';}});
-</script><script defer src="/js/unified-menu.js?v=20261110"></script>
+</script><script defer src="/js/unified-menu.js?v=20261226-alke"></script>
 </body></html>
