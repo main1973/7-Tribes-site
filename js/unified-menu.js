@@ -12,7 +12,7 @@
     ]},
     {title:'Community', links:[
       ['Loop','https://loop.7trb.com'], ['Connect','https://connect.7trb.com'],
-      ['Nuru','https://nuruai.org/'], ['Telegram','https://t.me/SevenTribeowner']
+      ['ALKÉ Network','https://play.google.com/store/apps/details?id=com.alkebuleum.nuru'], ['Telegram','https://t.me/SevenTribeowner']
     ]},
     {title:'Resources', links:[
       ['Detroit Resources','/detroit-resources.html'], ['Builders','/builders.html'], ['Developers','/developers.html'],
@@ -22,7 +22,7 @@
   var QUICK = [
     ['Home','/'], ['Ecosystem','/ecosystem.html'], ['Learn','/learn.html'],
     ['Loop','https://loop.7trb.com'], ['Connect','https://connect.7trb.com'],
-    ['Nuru','https://nuruai.org/']
+    ['ALKÉ Network','https://play.google.com/store/apps/details?id=com.alkebuleum.nuru']
   ];
 
   function current(href) {
@@ -38,7 +38,7 @@
   var APP_ICON_URLS = {
     'Loop': 'https://loop.7trb.com/favicon.png',
     'Connect': 'https://connect.7trb.com/favicon.ico',
-    'Nuru': 'https://nuruai.org/favicon.ico'
+    'ALKÉ Network': 'https://nuruai.org/favicon.ico'
   };
   function link(label, href, className) {
     var a = document.createElement('a');

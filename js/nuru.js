@@ -148,7 +148,7 @@
 
   async function request(method, params) {
     if (!state.provider || typeof state.provider.request !== "function") {
-      throw new Error("Nuru provider is unavailable");
+      throw new Error("ALKÉ Network provider is unavailable");
     }
     return state.provider.request({ method: method, params: params || [] });
   }
@@ -359,7 +359,7 @@
       await refreshBalances();
     } catch (error) {
       state.loading = false;
-      state.error = error && error.message ? error.message : "Nuru identity could not be loaded";
+      state.error = error && error.message ? error.message : "ALKÉ Network identity could not be loaded";
       state.aaBalance = { status: "unavailable", raw: null, normalized: null, error: state.error };
       state.signerBalance = { status: "unavailable", raw: null, normalized: null, error: state.error };
       state.totalBalance = { status: "unavailable", raw: null, normalized: null, error: state.error };
@@ -379,7 +379,7 @@
     try {
       return await restoreAuthorizedState();
     } catch (error) {
-      state.error = error && error.message ? error.message : "Nuru authorization could not be checked";
+      state.error = error && error.message ? error.message : "ALKÉ Network authorization could not be checked";
       emit();
       return snapshot();
     }
@@ -387,7 +387,7 @@
 
   async function connect() {
     const provider = state.provider || await discoverProvider();
-    if (!provider) throw new Error("Open this dashboard inside Nuru dApp Browser for full wallet identity features.");
+    if (!provider) throw new Error("Open this dashboard inside ALKÉ Network dApp Browser for full wallet identity features.");
     const accounts = await request("eth_requestAccounts");
     return restoreAuthorizedState(accounts);
   }
