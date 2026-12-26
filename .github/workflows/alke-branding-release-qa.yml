@@ -1,0 +1,25 @@
+name: ALKÉ Network branding release QA
+on:
+  push:
+    branches: [qa/alke-network-branding-20261226]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NODE_ENV: test
+      DATABASE_URL: ""
+      STRIPE_SECRET_KEY: ""
+      RESEND_API_KEY: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check js/nuru.js
+      - run: node --check js/unified-menu.js
+      - run: node --test tests/nuru-state.test.cjs
